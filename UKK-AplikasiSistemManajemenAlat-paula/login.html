@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="login-container">
+    <h2>Login</h2>
+    <form id="loginForm">
+        <input type="text" id="username" placeholder="Username" required><br>
+        <input type="password" id="password" placeholder="Password" required><br>
+        <select id="role" required>
+            <option value="">--Pilih Role--</option>
+            <option value="admin">Admin</option>
+            <option value="petugas">Petugas</option>
+            <option value="peminjam">Peminjam</option>
+        </select><br>
+        <button type="submit" class="btn">Masuk</button>
+    </form>
+    <p id="message" style="color:red;"></p>
+</div>
+
+<script>
+    const loginForm = document.getElementById("loginForm");
+    const message = document.getElementById("message");
+
+    // Data contoh user (username:password:role)
+    const users = [
+        {username: "admin1", password: "admin123", role: "admin"},
+        {username: "petugas1", password: "petugas123", role: "petugas"},
+        {username: "peminjam1", password: "peminjam123", role: "peminjam"}
+    ];
+
+    loginForm.addEventListener("submit", function(e) {
+        e.preventDefault();
+        const username = document.getElementById("username").value;
+        const password = document.getElementById("password").value;
+        const role = document.getElementById("role").value;
+
+        const user = users.find(u => u.username === username && u.password === password && u.role === role);
+
+        if(user) {
+            // Redirect sesuai role
+            if(role === "admin") {
+                window.location.href = "admin.html";
+            } else if(role === "petugas") {
+                window.location.href = "petugas.html";
+            } else {
+                window.location.href = "peminjam.html";
+            }
+        } else {
+            message.textContent = "Login gagal! Periksa username, password, dan role.";
+        }
+    });
+</script>
+</body>
+</html>

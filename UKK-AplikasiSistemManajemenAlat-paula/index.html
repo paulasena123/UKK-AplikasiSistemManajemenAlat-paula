@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aplikasi Peminjaman Barang</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Reset & Font */
+body, h1, h2, h3, p, a { margin: 0; padding: 0; font-family: Arial, sans-serif; }
+a { text-decoration: none; color: inherit; }
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('hero-bg.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+.hero h1 { font-size: 3rem; margin-bottom: 20px; }
+.hero p { font-size: 1.2rem; margin-bottom: 30px; }
+.hero .btn {
+    background: #2563eb;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.hero .btn:hover { background: #1d4ed8; }
+
+/* Features Section */
+.features {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f4f6f8;
+}
+.features h2 { margin-bottom: 50px; color: #1e3a8a; font-size: 2.2rem; }
+.feature-box {
+    display: inline-block;
+    width: 250px;
+    margin: 20px;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.feature-box h3 { color: #2563eb; margin-bottom: 15px; }
+.feature-box p { font-size: 0.95rem; color: #333; line-height: 1.5; }
+
+/* About Section */
+.about {
+    padding: 80px 20px;
+    text-align: center;
+}
+.about h2 { margin-bottom: 30px; color: #1e3a8a; font-size: 2rem; }
+.about p { max-width: 600px; margin: 0 auto; color: #555; line-height: 1.6; }
+
+/* Testimonials */
+.testimonials {
+    background: #2563eb;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+.testimonials h2 { margin-bottom: 50px; }
+.testimonial-box {
+    display: inline-block;
+    width: 300px;
+    margin: 20px;
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 10px;
+}
+.testimonial-box p { font-style: italic; margin-bottom: 15px; }
+.testimonial-box h3 { font-weight: normal; }
+
+/* Footer */
+footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+footer a { color: #fff; text-decoration: underline; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .feature-box, .testimonial-box { width: 80%; }
+    .hero h1 { font-size: 2rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<header class="hero">
+    <div class="container">
+        <h1>Selamat Datang di Sistem Peminjaman Barang</h1>
+        <p>Kelola peminjaman dan pengembalian barang dengan cepat, mudah, dan aman.</p>
+        <a href="login.html" class="btn">Login Sekarang</a>
+    </div>
+</header>
+
+<!-- Features Section -->
+<section class="features">
+    <h2>Fitur Utama</h2>
+    <div class="feature-box">
+        <h3>Kelola Barang</h3>
+        <p>Tambahkan, edit, dan pantau semua barang yang tersedia untuk dipinjam.</p>
+    </div>
+    <div class="feature-box">
+        <h3>Kelola User</h3>
+        <p>Tambahkan pengguna baru dan atur role admin, petugas, atau peminjam.</p>
+    </div>
+    <div class="feature-box">
+        <h3>Peminjaman & Pengembalian</h3>
+        <p>Proses peminjaman dan pengembalian barang dengan sistem yang terstruktur.</p>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about">
+    <h2>Tentang Aplikasi</h2>
+    <p>Aplikasi ini memudahkan instansi atau organisasi untuk memanage peminjaman barang. Semua data pencatatan, dari peminjaman hingga pengembalian, tersimpan rapi dan aman sehingga mengurangi risiko kehilangan atau salah pencatatan.</p>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+    <h2>Pendapat Pengguna</h2>
+    <div class="testimonial-box">
+        <p>"Dengan aplikasi ini, proses peminjaman barang jadi lebih cepat dan rapi!"</p>
+        <h3>- Admin Sekolah X</h3>
+    </div>
+    <div class="testimonial-box">
+        <p>"Pengembalian barang sekarang tercatat otomatis dan tidak ada yang tertinggal."</p>
+        <h3>- Petugas Lab Y</h3>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 Sistem Peminjaman Barang. <a href="mailto:info@aplikasi.com">Kontak Kami</a></p>
+</footer>
+
+</body>
+</html>
